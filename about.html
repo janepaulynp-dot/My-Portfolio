@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8f9fa;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        nav a:hover {
+            background: #007bff;
+            color: #fff;
+        }
+
+        /* About Section */
+        .about-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 3rem 5%;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #007bff;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .about-img {
+            flex: 0.8;
+            display: flex;
+            justify-content: center;
+        }
+
+        .about-img img {
+            max-width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .about-img img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #fff;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-img">
+            <img src="assets/profile.jpg" alt="Profile Image">
+        </div>
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Hello! I’m <strong>Jane Paulyn Poquita</strong>, a dedicated English Teacher, Virtual Assistant, and CRM & Workflow Strategist. 
+               I am passionate about helping students achieve their language goals and assisting businesses in building efficient, automated workflows.</p>
+            <p>With years of experience in education, administration, and technology, I combine creativity with strategy to deliver 
+               high-quality results — whether in a classroom, a project, or a business operation.</p>
+            <p>When I’m not working, you’ll find me learning new skills, exploring tools that improve productivity, or enjoying quality time with family and friends.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Jane Paulyn Poquita. All rights reserved.
+    </footer>
+
+</body>
+</html>
